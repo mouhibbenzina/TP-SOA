@@ -1,0 +1,84 @@
+Connexion au service SOAP Country Information Service...
+Connexion réussie.
+
+Opérations disponibles :
+{
+  CountryInfoService: {
+    CountryInfoServiceSoap: {
+      ListOfContinentsByName: [Object],
+      ListOfContinentsByCode: [Object],
+      ListOfCurrenciesByName: [Object],
+      ListOfCurrenciesByCode: [Object],
+      CurrencyName: [Object],
+      ListOfCountryNamesByCode: [Object],
+      ListOfCountryNamesByName: [Object],
+      ListOfCountryNamesGroupedByContinent: [Object],
+      CountryName: [Object],
+      CountryISOCode: [Object],
+      CapitalCity: [Object],
+      CountryCurrency: [Object],
+      CountryFlag: [Object],
+      CountryIntPhoneCode: [Object],
+      FullCountryInfo: [Object],
+      FullCountryInfoAllCountries: [Object],
+      CountriesUsingCurrency: [Object],
+      ListOfLanguagesByName: [Object],
+      ListOfLanguagesByCode: [Object],
+      LanguageName: [Object],
+      LanguageISOCode: [Object]
+    },
+    CountryInfoServiceSoap12: {
+      ListOfContinentsByName: [Object],
+      ListOfContinentsByCode: [Object],
+      ListOfCurrenciesByName: [Object],
+      ListOfCurrenciesByCode: [Object],
+      CurrencyName: [Object],
+      ListOfCountryNamesByCode: [Object],
+      ListOfCountryNamesByName: [Object],
+      ListOfCountryNamesGroupedByContinent: [Object],
+      CountryName: [Object],
+      CountryISOCode: [Object],
+      CapitalCity: [Object],
+      CountryCurrency: [Object],
+      CountryFlag: [Object],
+      CountryIntPhoneCode: [Object],
+      FullCountryInfo: [Object],
+      FullCountryInfoAllCountries: [Object],
+      CountriesUsingCurrency: [Object],
+      ListOfLanguagesByName: [Object],
+      ListOfLanguagesByCode: [Object],
+      LanguageName: [Object],
+      LanguageISOCode: [Object]
+    }
+  }
+}
+
+Liste des continents :
+{
+  ListOfContinentsByNameResult: {
+    tContinent: [ [Object], [Object], [Object], [Object], [Object], [Object] ]
+  }
+}
+
+Code ISO de la Tunisie :
+{ CountryISOCodeResult: 'TN' }
+
+Capitale de la Tunisie :
+{ CapitalCityResult: 'Tunis' }
+
+Devise de la Tunisie :
+{ CountryCurrencyResult: { sISOCode: 'TND', sName: 'Dinars' } }
+
+Informations complètes sur la Tunisie :
+{
+  FullCountryInfoResult: {
+    sISOCode: 'TN',
+    sName: 'Tunisia',
+    sCapitalCity: 'Tunis',
+    sPhoneCode: '216',
+    sContinentCode: 'AF',
+    sCurrencyISOCode: 'TND',
+    sCountryFlag: 'http://www.oorsprong.org/WebSamples.CountryInfo/Flags/Tunisia.jpg',
+    Languages: { tLanguage: [Array] }
+  }
+}

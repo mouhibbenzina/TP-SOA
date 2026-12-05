@@ -1,0 +1,21 @@
+{
+  "name": "soap-country-client",
+  "version": "1.0.0",
+  "description": "TP Consommation et test d'un service web SOAP avec Node.js",
+  "main": "client.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "keywords": [
+    "soap",
+    "nodejs",
+    "express",
+    "countryinfo"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "soap": "^1.0.0"
+  }
+}

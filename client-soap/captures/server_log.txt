@@ -1,0 +1,71 @@
+Server running at http://localhost:3000
+SOAP REQUEST:
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope
+  xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:web="http://www.oorsprong.org/websamples.countryinfo">
+  <soap:Body>
+    <web:FullCountryInfo>
+      <web:sCountryISOCode>TN</web:sCountryISOCode>
+    </web:FullCountryInfo>
+  </soap:Body>
+</soap:Envelope>
+HTTP STATUS: 200
+SOAP RESPONSE:
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <m:FullCountryInfoResponse xmlns:m="http://www.oorsprong.org/websamples.countryinfo">
+      <m:FullCountryInfoResult>
+        <m:sISOCode>TN</m:sISOCode>
+        <m:sName>Tunisia</m:sName>
+        <m:sCapitalCity>Tunis</m:sCapitalCity>
+        <m:sPhoneCode>216</m:sPhoneCode>
+        <m:sContinentCode>AF</m:sContinentCode>
+        <m:sCurrencyISOCode>TND</m:sCurrencyISOCode>
+        <m:sCountryFlag>http://www.oorsprong.org/WebSamples.CountryInfo/Flags/Tunisia.jpg</m:sCountryFlag>
+        <m:Languages>
+          <m:tLanguage>
+            <m:sISOCode>ara</m:sISOCode>
+            <m:sName>Arabic</m:sName>
+          </m:tLanguage>
+        </m:Languages>
+      </m:FullCountryInfoResult>
+    </m:FullCountryInfoResponse>
+  </soap:Body>
+</soap:Envelope>
+SOAP REQUEST:
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope
+  xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:web="http://www.oorsprong.org/websamples.countryinfo">
+  <soap:Body>
+    <web:FullCountryInfo>
+      <web:sCountryISOCode>FR</web:sCountryISOCode>
+    </web:FullCountryInfo>
+  </soap:Body>
+</soap:Envelope>
+HTTP STATUS: 200
+SOAP RESPONSE:
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <m:FullCountryInfoResponse xmlns:m="http://www.oorsprong.org/websamples.countryinfo">
+      <m:FullCountryInfoResult>
+        <m:sISOCode>FR</m:sISOCode>
+        <m:sName>France</m:sName>
+        <m:sCapitalCity>Paris</m:sCapitalCity>
+        <m:sPhoneCode>33</m:sPhoneCode>
+        <m:sContinentCode>EU</m:sContinentCode>
+        <m:sCurrencyISOCode>EUR</m:sCurrencyISOCode>
+        <m:sCountryFlag>http://www.oorsprong.org/WebSamples.CountryInfo/Flags/France.jpg</m:sCountryFlag>
+        <m:Languages>
+          <m:tLanguage>
+            <m:sISOCode>fr</m:sISOCode>
+            <m:sName>French</m:sName>
+          </m:tLanguage>
+        </m:Languages>
+      </m:FullCountryInfoResult>
+    </m:FullCountryInfoResponse>
+  </soap:Body>
+</soap:Envelope>

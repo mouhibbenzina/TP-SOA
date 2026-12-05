@@ -1,27 +1,24 @@
-# TP e-Services · ISET Zaghouan
+﻿# TP Architecture OrientÃ©e Services (SOA) Â· ISET Zaghouan
 
-Travaux pratiques de **e-services** à l'ISET de Zaghouan.
+Cours, ateliers, TD et client SOAP pour les architectures orientÃ©es services.
 
 ## Contenu
 
-- Web services (REST, SOAP)
-- Architecture orientée services (SOA)
-- Intégration et APIs
+- `atelier/`
+- `client-soap/`
+- `cours/`
+- `tp/`
 
-## Structure
+## Utilisation
 
-```
-seances/
-  seance-01/
-  seance-02/
-projets/
-ressources/
-```
+TÃ©lÃ©chargez le dÃ©pÃ´t (Code > Download ZIP) et consultez les ressources pour votre
+Ã©tude personnelle.
 
-## Contribuer
+## License
 
-- Rangez vos fichiers dans la séance correspondante
-- Pas de clés, mots de passe ou données personnelles
-- Ouvrez une Pull Request pour proposer vos travaux
+**Personal use only** - tÃ©lÃ©chargement autorisÃ©, mais pas de copie, de
+redistribution ni de captures d'Ã©cran. Voir [LICENSE.md](LICENSE.md).
 
-Ce dépôt fait partie de l'espace GitHub [ISET-ZAGHOUAN](https://github.com/mouhibbenzina/ISET-ZAGHOUAN).
+---
+
+Fait partie de l'espace [ISET-ZAGHOUAN](https://github.com/mouhibbenzina/ISET-ZAGHOUAN) Â· ISET de Zaghouan, Tunisie.
